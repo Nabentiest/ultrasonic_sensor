@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="dist/default/production\ultrasonic_sensor.X.production.hex">
+    <memory name="program">
+      <units>words</units>
+      <length>16384</length>
+      <used>1501</used>
+      <free>14883</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>2016</length>
+      <used>121</used>
+      <free>1895</free>
+    </memory>
+  </executable>
+</project>
